@@ -1,0 +1,10 @@
+{
+  "name": "early-handoff",
+  "version": "0.5.0",
+  "description": "Writes the handoff summary in the background before the context fills up, and swaps it in when the compaction point is reached. Your messages, the task list and the changed files are copied word for word by the program and carried over. Personal project, not official",
+  "author": {
+    "name": "Faintheimer"
+  },
+  "license": "Apache-2.0",
+  "types": "./types/index.d.ts"
+}

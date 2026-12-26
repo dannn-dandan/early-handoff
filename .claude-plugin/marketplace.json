@@ -1,0 +1,12 @@
+{
+  "name": "early-handoff",
+  "description": "A small plugin that cuts the wait when Claude Code compacts a conversation. Personal project, not official",
+  "owner": { "name": "Faintheimer" },
+  "plugins": [
+    {
+      "name": "early-handoff",
+      "source": "./plugins/early-handoff",
+      "description": "Writes the handoff summary in the background before the context fills up, and swaps it in when the compaction point is reached"
+    }
+  ]
+}
